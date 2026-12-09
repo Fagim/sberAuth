@@ -21,7 +21,7 @@
         <jackson-databind.version>3.3.0</jackson-databind.version>
         <cucumber.version>8.1.0</cucumber.version>
         <allure.version>3.1.0</allure.version>
-        <allure.report.version>2.35.1</allure.report.version>
+        <allure.report.version>2.46.2</allure.report.version>
         <allure.maven.version>2.18.0</allure.maven.version>
         <owner.version>1.0.12</owner.version>
     </properties>
